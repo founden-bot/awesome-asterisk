@@ -85,6 +85,8 @@ Signalling at carrier volume is a different job from running a PBX, and mixing t
 - [coturn](https://github.com/coturn/coturn) - The STUN and TURN server nearly every WebRTC deployment ends up running.
 - [SpanDSP](https://github.com/freeswitch/spandsp) - DSP library covering fax modulation, tone handling and echo cancellation.
 
+- [pbx-prompt-converter](https://github.com/founden-bot/pbx-prompt-converter) - Zero-dependency browser and Node.js converter for Asterisk prompt formats (anti-aliased `.ulaw`, `.alaw`, `.sln16`, 8 kHz PCM/u-law WAV) with CI-tested Asterisk 20 holiday dialplans and free 2027 holiday recordings (MIT).
+
 ## Testing and troubleshooting
 
 - [SIPp](https://github.com/SIPp/sipp) - Traffic generator and test tool for SIP. Still the standard way to load test a signalling path.
